@@ -1,1 +1,9 @@
-Handle specific user actions such as dialogues, pin popups, startover dialogues, video slates, by using the corresponding API as prescribed below. 
+Handle specific user actions such as:
+* app backgrounding / foregrounding,
+* dialogues, 
+* pin popups, 
+* startover dialogues, 
+* video slates, 
+* etc
+
+by using the corresponding API as prescribed on the corresponding pages. 
