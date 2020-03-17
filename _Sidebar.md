@@ -5,7 +5,7 @@
   * [Integrating players](https://github.com/konstantin-shinkarenko/doc-sample-proj/wiki/Integrate-players)
     * [HTML5 Desktop Player](https://github.com/konstantin-shinkarenko/doc-sample-proj/wiki/Player:-HTML5-Desktop-Player)
     * [Custom player](https://github.com/konstantin-shinkarenko/doc-sample-proj/wiki/Player:-custom-player)
-    * [Integrating smartTVs]()
+    * [SmartTVs](https://github.com/konstantin-shinkarenko/doc-sample-proj/wiki/Player:-SmartTVs)
   * [Handling Ads](https://github.com/konstantin-shinkarenko/doc-sample-proj/wiki/Handling-Ads)
     * [Init AdAnalytics](https://github.com/konstantin-shinkarenko/doc-sample-proj/wiki/Ads:-Init-AdAnalytics-object)
     * [Set Ad Metadata](https://github.com/konstantin-shinkarenko/doc-sample-proj/wiki/Ads:-Set-Ad-Metadata)
