@@ -1,5 +1,5 @@
 * [Home](https://github.com/konstantin-shinkarenko/doc-sample-proj/wiki/Conviva-JavaScript-SDK)
-  * [Installation](https://github.com/konstantin-shinkarenko/doc-sample-proj/wiki/Install)
+  * [Installation](https://github.com/konstantin-shinkarenko/doc-sample-proj/wiki/Installation)
   * [Init and key steps](https://github.com/konstantin-shinkarenko/doc-sample-proj/wiki/Init-and-key-steps)
   * [Integrating players](https://github.com/konstantin-shinkarenko/doc-sample-proj/wiki/Integrate-players)
     * [HTML5 Desktop Player](https://github.com/konstantin-shinkarenko/doc-sample-proj/wiki/Player:-HTML5-Desktop-Player)
