@@ -1,0 +1,1 @@
+To install Conviva library, use NPM or download from [this link](https://github.com/conviva-js-sdk-download)
