@@ -1,0 +1,1 @@
+Handle specific user actions such as dialogues, pin popups, startover dialogues, video slates, by using the corresponding API as prescribed below. 
