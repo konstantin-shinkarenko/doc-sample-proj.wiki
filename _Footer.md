@@ -1,1 +1,1 @@
-conviva confidential
+contact team.devices@conviva.com in case of questions
