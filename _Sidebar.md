@@ -15,3 +15,4 @@
     * [User Dialogue](https://github.com/konstantin-shinkarenko/doc-sample-proj/wiki/User-Action:-Handle-User-Dialogue)
   * [Cleanup](https://github.com/konstantin-shinkarenko/doc-sample-proj/wiki/Cleanup)
   * [Limitations](https://github.com/konstantin-shinkarenko/doc-sample-proj/wiki/Limitations)
+  * [New one](https://github.com/konstantin-shinkarenko/doc-sample-proj/wiki/New-One)
