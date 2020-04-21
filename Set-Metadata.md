@@ -1,4 +1,3 @@
-## 1. Reporting Metadata
 
 Metadata of the video should be reported as tags via contentInfo map object.
 
