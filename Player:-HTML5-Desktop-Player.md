@@ -1,7 +1,6 @@
-# Integrate HTML5 Desktop Player
-NOTE: this might NOT work on a smartTV or an STB running a browser! 
+# Integrate Exo Player
 
 Set player reference to Conviva videoAnalytics using this API:
-`videoAnalytics.setVideoPlayer(html5Video);`
+`videoAnalytics.setVideoPlayer(exoPlayer);`
 
 Since that moment, Conviva library will listen for all events automatically. 
