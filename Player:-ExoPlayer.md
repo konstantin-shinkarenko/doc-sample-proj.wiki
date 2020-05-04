@@ -1,5 +1,3 @@
-## Integrate Exo Player
-
 Conviva ExoPlayer module auto-detects video events emitted by ExoPlayer.
 Therefore, it's not necessary to report these events explicitly by using "reportPlaybackMetric()" API. 
 It's still required to report application events such as backgrounding, metadata, session close, ad-related events. 
