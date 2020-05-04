@@ -1,6 +1,6 @@
-# Conviva Android Sensor integration. 
+## Conviva Android Sensor integration. 
 
-## Prerequisites: 
+### Prerequisites: 
 
 A. **CUSTOMER_KEYs** for your account to start reporting data.
 Conviva provides two accounts: one for test, one for production. 
@@ -12,7 +12,7 @@ B. **GatewayURL** to enable debugging of your traffic via online tool [Touchston
 The gatewayUrl is specific for your account and shall ONLY be used for tests, never for PROD deployment:
 https://<YOUR_TEST_ACCOUNT_CUSTOMER_KEY>.testonly.conviva.com
 
-## The key steps for integration: 
+### The key steps for integration: 
 * Install the library
 * Init using the CUSTOMER_KEY
 * Set Device Metadata (NOTE: check which fields are required for your platform / player, Conviva auto-detects certain value to make it easier);
@@ -26,5 +26,5 @@ https://<YOUR_TEST_ACCOUNT_CUSTOMER_KEY>.testonly.conviva.com
 * Submit the app to Conviva for certification and get thumbs up! 
 * Go live with your app - swap your TEST CUSTOMER_KEY by the PROD one, and make sure NO gatewayUrl for Touchstone used! 
 
-## Done! 
-Analyse your data in Pulse and improve your viewer experience - let's make video experience better! 
+### Done! 
+Analyse your data in [Pulse](https://pulse.conviva.com) and improve your viewer experience - let's make video experience better! 
