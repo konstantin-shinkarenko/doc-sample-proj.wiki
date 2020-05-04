@@ -4,7 +4,7 @@
   * [Integrating video players](https://github.com/konstantin-shinkarenko/doc-sample-proj/wiki/Integrate-players)
     * [Exo Player](https://github.com/konstantin-shinkarenko/doc-sample-proj/wiki/Player:-ExoPlayer)
     * [Custom player](https://github.com/konstantin-shinkarenko/doc-sample-proj/wiki/Player:-custom-player)
-    * [NexStreaming (etc)](https://github.com/konstantin-shinkarenko/doc-sample-proj/wiki/Player:-NexStreaming)
+    * [NexStreaming (f.ex)](https://github.com/konstantin-shinkarenko/doc-sample-proj/wiki/Player:-NexStreaming)
   * [Handling Ads - WIP](https://github.com/konstantin-shinkarenko/doc-sample-proj/wiki/Handling-Ads)
     * [Init AdAnalytics](https://github.com/konstantin-shinkarenko/doc-sample-proj/wiki/Ads:-Init-AdAnalytics-object)
     * [Set Ad Metadata - WIP](https://github.com/konstantin-shinkarenko/doc-sample-proj/wiki/Ads:-Set-Ad-Metadata)
