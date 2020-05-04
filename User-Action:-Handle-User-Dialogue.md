@@ -7,9 +7,7 @@ User Dialogues such as:
 Shall be handled using the following API:
 On dialogue shown: 
 
-`convivaAnalytics.reportEvent(XYZ)`
-
+`videoAnalytics.reportPlaybackEvent(ConvivaSdkConstants.USER_WAIT_STARTED);`
+ 
 On dialogue dismiss: 
-
-`convivaAnalytics.reportEvent(XYZ)`
-
+`videoAnalytics.reportPlaybackEvent(ConvivaSdkConstants.USER_WAIT_ENDED);`
