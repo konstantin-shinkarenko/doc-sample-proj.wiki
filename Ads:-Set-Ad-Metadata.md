@@ -1,1 +1,1 @@
-[NEXT STEP](https://github.com/konstantin-shinkarenko/doc-sample-proj/wiki/Ads:-Set-Ad-Metadata)
+[NEXT STEP](https://github.com/konstantin-shinkarenko/doc-sample-proj/wiki/Ads:-report-Ad-Events)
