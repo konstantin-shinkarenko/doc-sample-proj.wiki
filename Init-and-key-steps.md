@@ -17,11 +17,11 @@ Init the SDK by initialising ConvivaAnalytics object:
 ConvivaAnalytics.init(Context appContext, String customerKey, Map<string, object> settings); 
 ```
 * `appContext`: Android application context;
-* `customerKey`: String to identify specific customer account. Different keys shall be used for development / debug versus production environment. Find your keys on the [account info](https://pulse.conviva.com/account_info) page in Pulse;
+* `customerKey`: String to identify specific customer account. Different keys shall be used for development / debug versus production environment. Find your keys on the [account info](https://pulse.conviva.com/settings/account_summary) page in Pulse;
 * `settings`: Map of Conviva settings to enable debug. Shall NOT be set in production - pass null or skip it. 
 <br>The allowed parameters are:	</br>
-<br>- ```ConvivaSdkConstants.GATEWAY_URL // Touchstone URL, String ```</br>
-<br>- ```ConvivaSdkConstants.LOG_LEVEL // set to ConvivaSdkConstants.LogLevel.DEBUG for debug-level log verbosity```</br>
+<br>- ```ConvivaSdkConstants.GATEWAY_URL```: once enabled, your Conviva data will appear in [Touchstone](https://touchstone.conviva.com);
+<br>- ```ConvivaSdkConstants.LOG_LEVEL // set to ConvivaSdkConstants.LogLevel.DEBUG for debug-level log verbosity```</br>.
 
 Sample code illustrating initialisation with / without debug can be found here.  
 
