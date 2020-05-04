@@ -1,5 +1,4 @@
 * [Home](https://github.com/konstantin-shinkarenko/doc-sample-proj/wiki)
-  * [Installation](https://github.com/konstantin-shinkarenko/doc-sample-proj/wiki/Installation)
   * [Init and key steps](https://github.com/konstantin-shinkarenko/doc-sample-proj/wiki/Init-and-key-steps)
   * [Set Metadata](https://github.com/konstantin-shinkarenko/doc-sample-proj/wiki/Set-Metadata)
   * [Integrating players](https://github.com/konstantin-shinkarenko/doc-sample-proj/wiki/Integrate-players)
