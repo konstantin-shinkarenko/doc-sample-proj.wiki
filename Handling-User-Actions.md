@@ -12,4 +12,4 @@ The general syntax of the API is:
 
 `videoAnalytics.reportPlaybackEvent(event_type);`
 
-where 'event_type' is Conviva-defined constant (ConvivaSDKConstants). 
+where 'event_type' is Conviva-defined constant (ConvivaSdkConstants). 
