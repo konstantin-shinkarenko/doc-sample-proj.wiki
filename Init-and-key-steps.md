@@ -14,8 +14,8 @@ implementation 'com.conviva.sdk:conviva-exoplayer-sdk:4.0+'
 ### 2. Init ConvivaAnalytics
 Init the SDK by initialising ConvivaAnalytics object: 
 ```
-init(Context appContext, String customerKey); // init for Production
-init(Context appContext, String customerKey, Map<string, object> settings); // use 'settings' for Debug release
+ConvivaAnalytics.init(Context appContext, String customerKey); // init for Production
+ConvivaAnalytics.init(Context appContext, String customerKey, Map<string, object> settings); // use 'settings' for Debug release
 ```
 
 * `appContext`: Android application context;
@@ -41,7 +41,6 @@ Sample code illustrating initialisation with / without debug:
 ```
 ☞ IMPORTANT: Please remove the Touchstone gatewayUrl and LogLevel settings for your production release.
 NO need to explicitly set gatewayUrl for production: the Conviva SDK has the right default value. 
-
 
 ### 3. Set Device Metadata
 For Android, Conviva detects device metadata automatically. 
