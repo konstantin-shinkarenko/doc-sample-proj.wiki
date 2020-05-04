@@ -11,7 +11,7 @@ Respectively, you will get two keys: TEST and PROD.
 Obtain your CUSTOMER_KEY here: [Pulse - Account Info](https://pulse.conviva.com/settings/account_summary). 
 Ask your Conviva representative for assistance if you have problems logging in.  
 
-2. **GatewayURL** to enable debugging of your traffic via online tool [Touchstone] (https://touchstone.conviva.com):
+2. **GatewayURL** to enable debugging of your traffic via online tool [Touchstone](https://touchstone.conviva.com) :
 The gatewayUrl is specific for your account and shall ONLY be used for tests, never for PROD deployment:
 ```
 https://<YOUR_TEST_ACCOUNT_CUSTOMER_KEY>.testonly.conviva.com
