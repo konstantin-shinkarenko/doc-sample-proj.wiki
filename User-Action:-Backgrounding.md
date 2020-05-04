@@ -1,4 +1,4 @@
-Handle backgrounding (e.g "home" button in SmartTV apps):
+Handle backgrounding event (e.g "home"/"power off" buttons):
 `convivaAnalytics.reportBackgrounding()`
 
 On foregrounding: 
