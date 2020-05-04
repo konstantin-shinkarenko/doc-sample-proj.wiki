@@ -1,6 +1,8 @@
 ## Conviva Android Sensor integration. 
 ```
-NOTE: This documentation is for Android SDK 4.0.2 and above. If you are using the legacy SDK, we highly recommend you upgrade to the new SDK below. For reference, the deprecated legacy SDK documentation can be found [here](https://community.conviva.com/site/global/platforms/android/android_sdk/tutorials/integrate_custom/old_index.gsp).
+NOTE: This documentation is for Android SDK 4.0.2 and above. 
+If you are using the legacy SDK, we highly recommend you upgrade to the new SDK. 
+For reference, the deprecated legacy SDK documentation can be found [here](https://community.conviva.com/site/global/platforms/android/android_sdk/tutorials/integrate_custom/old_index.gsp).
 ```
 ### Prerequisites: 
 
