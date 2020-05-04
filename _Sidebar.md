@@ -8,6 +8,8 @@
   * [Handling Ads - WIP](https://github.com/konstantin-shinkarenko/doc-sample-proj/wiki/Handling-Ads)
     * [Init AdAnalytics](https://github.com/konstantin-shinkarenko/doc-sample-proj/wiki/Ads:-Init-AdAnalytics-object)
     * [Set Ad Metadata - WIP](https://github.com/konstantin-shinkarenko/doc-sample-proj/wiki/Ads:-Set-Ad-Metadata)
+    * [Google IMA (f.ex)](https://github.com/konstantin-shinkarenko/doc-sample-proj/wiki/Ads:-Google-IMA)
+    * [Freewheel (f.ex)](https://github.com/konstantin-shinkarenko/doc-sample-proj/wiki/Ads:-Freewheel)
     * [Report Ad events - WIP](https://github.com/konstantin-shinkarenko/doc-sample-proj/wiki/Ads:-report-Ad-Events)
  * [Handling User Actions](https://github.com/konstantin-shinkarenko/doc-sample-proj/wiki/Handling-User-Actions)
     * [Backgrounding](https://github.com/konstantin-shinkarenko/doc-sample-proj/wiki/User-Action:-Backgrounding)
