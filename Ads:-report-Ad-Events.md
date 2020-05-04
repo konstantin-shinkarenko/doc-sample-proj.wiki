@@ -3,12 +3,12 @@ Conviva captures them automatically.
 If no module available, refer to the below documentation: 
 
 Here's the list of ad events to be reported from your application to Conviva: 
-* adAnalytics.reportAdLoaded(Map<String,Object> adInfo);
-* adAnalytics.reportAdStarted(Map<String,Object> adInfo);
-* adAnalytics.reportAdFailed(Map<String,Object> adInfo, String errorMessage);
-* adAnalytics.reportAdSkipped();
-* adAnalytics.reportAdEnded();
-* adAnalytics.reportAdMetric(ConvivaSdkConstants.PLAYBACK.<KEY_NAME> key, int | long | String | enum value);
+* `adAnalytics.reportAdLoaded(Map<String,Object> adInfo);`
+* `adAnalytics.reportAdStarted(Map<String,Object> adInfo);`
+* `adAnalytics.reportAdFailed(Map<String,Object> adInfo, String errorMessage);`
+* `adAnalytics.reportAdSkipped();`
+* `adAnalytics.reportAdEnded();`
+* `adAnalytics.reportAdMetric(ConvivaSdkConstants.PLAYBACK.<KEY_NAME> key, int | long | String | enum value);`
 Refer to the available list of pre-defined metric keys in the table below. 
 
 TBD: specification for each method
