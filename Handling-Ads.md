@@ -1,7 +1,9 @@
-Handling ads is very simple: 
-report to videoAnalytics that you start the ad block: 
+To handle ads, inform videoAnalytics object that ad block is started: 
 
-`videoAnalytics.reportAdBreakStarted(1,2,3)`
+`reportAdBreakStarted(/* ConvivaSdkConstants.AdType */ adType, /* ConvivaSdkConstants.AdPlayer */ adPlayer);`
 
-when ended: 
+The ideal event for doing this is when main video gets paused to clear stage for Ad playback.
+
+On ad block ended: 
+
 `videoAnalytics.reportAdBreakEnded()`
