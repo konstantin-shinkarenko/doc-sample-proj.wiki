@@ -9,10 +9,9 @@ Conviva categorizes metadata tags into three buckets:
 ## Pre-defined and Custom metadata API syntax 
 To set pre-defined or custom tags for video content, use the method setContentInfo(): 
 ```
-Map<String,Object> contentInfo = new HashMap< >();
-contentInfo.put("tag_key", "value");
 ConvivaVideoAnalytics.setContentInfo (Map<String, Object> contentInfo);
 ```
+* contentInfo: map containing the key - value pairs of tags for video content; 
 
 To set pre-defined or custom tags for ad content, use the method setAdInfo():
 ```
@@ -24,13 +23,18 @@ ConvivaAdAnalytics.setAdInfo (Map<String, Object> contentInfo);`
 ### Pre-Defined Tags
 
 The pre-defined tags are specified below along with description and use case. 
-All the keys are defined as enums of ConvivaSdkConstants. 
+All the keys are defined as enums of ConvivaSdkConstants. Note that the same tag keys are applicable for both content and ads. 
 An example usage of pre-defined tag:
 ```
 Map<String, Object> contentInfo = new HashMap<String, Object>();
 contentInfo.put(ConvivaSdkConstants.ASSET_NAME, "[channel_id] Live Channel Name");
 ... // set the values for the other keys as appropriate 
 videoAnalytics.setContentInfo(contentInfo);
+
+Map<String, Object> adInfo = new HashMap<String, Object>();
+adInfo.put(ConvivaSdkConstants.ASSET_NAME, "[ad_id] My pre-roll ad asset");
+... // set the values for the other keys as appropriate 
+adAnalytics.setAdInfo(adInfo);
 ```
 
 |Key|Type|Description|
