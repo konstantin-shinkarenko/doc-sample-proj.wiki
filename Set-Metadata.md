@@ -2,7 +2,7 @@ Metadata is a very powerful way to enrich your analytics. It's applicable for ei
 Provide metadata to analyse your data under different dimensions, e.g content, audience, device, workflow, player, versioning and so on. 
 
 Conviva categorizes metadata tags into three buckets:
-* **Pre-defined**: common, Conviva-defined tags that shall be reported as part of contentInfo for video and ad content.
+* **Pre-defined**: common, Conviva-defined tags that describe video and ad content, versioning, workflows, etc. The full list of pre-defined tags is further down that page. 
 * **Device metadata**. May or may not be auto-detected by Conviva. For Android, Conviva auto-detects device metadata.  
 * **Custom Tags**: tags that allows to extend metadata by your specific tags for either video or ad content, per business requirement. 
 
