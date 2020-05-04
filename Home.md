@@ -10,13 +10,12 @@ The key steps for integration:
 * Install the library
 * Init using the CUSTOMER_KEY
 * Set Device Metadata (NOTE: check which fields are required for your platform / player, Conviva auto-detects certain value to make it easier);
-* For each video playback session: 
-** Set metadata (content, workflow, audience, etc)
-** Report user playback request
-** Report video events OR set player object reference to Conviva
-** Report ad events (if applicable)
-** Handle user actions (backgrounding, user dialogue, etc)
-** Report end of playback
+* Implement reporting: 
+* * Report user playback request along with metadata (content, workflow, audience, etc)
+* * Report video events OR pass player object reference to Conviva for auto-detection
+* * Report ad events (if applicable)
+* * Report user actions (backgrounding, user dialogue, etc)
+* * Report end of playback
 * Once done -  do sanity check using self-validation: [App Manager -> Validate Build](https://apps.conviva.com/verification/setup-environment)
 * Submit the app to Conviva for certification and get thumbs up! 
 * Go live with your app - swap your TEST CUSTOMER_KEY by the PROD one, and make sure NO gatewayUrl for Touchstone used! 
