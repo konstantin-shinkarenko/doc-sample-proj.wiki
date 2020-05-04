@@ -2,17 +2,16 @@
 ```
 NOTE: This documentation is for Android SDK 4.0.2 and above. 
 If you are using the legacy SDK, we highly recommend you upgrade to the new SDK. 
-For reference, the deprecated legacy SDK documentation can be found [here](https://community.conviva.com/site/global/platforms/android/android_sdk/tutorials/integrate_custom/old_index.gsp).
 ```
 ### Prerequisites: 
 
-A. **CUSTOMER_KEYs** for your account to start reporting data.
+1. **CUSTOMER_KEYs** for your account to start reporting data.
 Conviva provides two accounts: one for test, one for production. 
 Respectively, you will get two keys: TEST and PROD. 
 Obtain your CUSTOMER_KEY here: [Pulse - Account Info](https://pulse.conviva.com/settings/account_summary). 
 Ask your Conviva representative for assistance if you have problems logging in.  
 
-B. **GatewayURL** to enable debugging of your traffic via online tool [Touchstone] (https://touchstone.conviva.com):
+2. **GatewayURL** to enable debugging of your traffic via online tool [Touchstone] (https://touchstone.conviva.com):
 The gatewayUrl is specific for your account and shall ONLY be used for tests, never for PROD deployment:
 ```
 https://<YOUR_TEST_ACCOUNT_CUSTOMER_KEY>.testonly.conviva.com
