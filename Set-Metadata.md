@@ -7,19 +7,19 @@ Conviva categorizes metadata tags into three buckets:
 * **Custom Tags**: tags that allows to extend metadata by your specific tags for either video or ad content, per business requirement. 
 
 ## Pre-defined and Custom metadata API syntax 
+### Provide video content metadata
 To set pre-defined or custom tags for video content, use the method setContentInfo(): 
 ```
 ConvivaVideoAnalytics.setContentInfo (Map<String, Object> contentInfo);
 ```
 * `contentInfo`: map containing the key - value pairs of tags for video content.
 
-
-To set pre-defined or custom tags for ad content, use the method setAdInfo():
+### Provide ad content metadata
+To set pre-defined or custom tags for the Ads, use the method setAdInfo():
 ```
-Map<String,Object> adInfo = new HashMap< >();
-adInfo.put("tag_key", "value");
-ConvivaAdAnalytics.setAdInfo (Map<String, Object> contentInfo);`
+ConvivaAdAnalytics.setAdInfo (Map<String, Object> adInfo);`
 ```
+* `adInfo`: map containing the key - value pairs of tags for the Ads.
 	
 ### Pre-Defined Tags
 
