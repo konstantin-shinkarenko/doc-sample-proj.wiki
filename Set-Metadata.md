@@ -11,7 +11,8 @@ To set pre-defined or custom tags for video content, use the method setContentIn
 ```
 ConvivaVideoAnalytics.setContentInfo (Map<String, Object> contentInfo);
 ```
-* contentInfo: map containing the key - value pairs of tags for video content; 
+* `contentInfo`: map containing the key - value pairs of tags for video content.
+
 
 To set pre-defined or custom tags for ad content, use the method setAdInfo():
 ```
