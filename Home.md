@@ -21,7 +21,7 @@ https://<YOUR_TEST_ACCOUNT_CUSTOMER_KEY>.testonly.conviva.com
 * Install the library
 * Init using the CUSTOMER_KEY
 * Set Device Metadata (NOTE: check which fields are required for your platform / player, Conviva auto-detects certain value to make it easier);
-* Implement reporting: 
+* Implement metadata & event reporting: 
 * * Report user playback request along with metadata (content, workflow, audience, etc)
 * * Report video events OR pass player object reference to Conviva for auto-detection
 * * Report ad events (if applicable)
