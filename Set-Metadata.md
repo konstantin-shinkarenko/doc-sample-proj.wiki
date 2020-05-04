@@ -1,16 +1,26 @@
+Metadata is a very powerful way to enrich your analytics. It's applicable for either video or ad analytics.
+Provide metadata to analyse your data under different dimensions, e.g content, audience, device, workflow, player, versioning and so on. 
 
-Metadata of the video should be reported as tags via contentInfo map object.
-
-Create a dictionary Map with the video metadata that will be collected when you associate it with a video playback using setContentInfo() API.
-
-	// Syntax of the API to set the Content Metadata
-	void setContentInfo (Map<String, Object> contentInfo);
-	
 Conviva categorizes metadata tags into three buckets:
+* Pre-defined: common, Conviva-defined tags that shall be reported as part of contentInfo for video and ad content.
+* Device metadata. May or may not be auto-detected by Conviva. For Android, Conviva auto-detects device metadata.  
+* Custom Tags: tags that allows to extend metadata by your specific tags for either video or ad content, per business requirement. 
 
-* Pre-defined Tags that must be reported as part of contentInfo for all videos.
-* Device related tags that automatically detected by Conviva backend.
-* Custom Tags per business requirement, specific to each customer.
+Report metadata. 
+To set pre-defined or custom tags for video content, use the method: 
+```
+Map<String,Object> contentInfo = new HashMap< >();
+contentInfo.put("tag_key", "value");
+ConvivaVideoAnalytics.setContentInfo (Map<String, Object> contentInfo);
+```
+
+To set pre-defined or custom tags for ad content, use the method:
+```
+Map<String,Object> adInfo = new HashMap< >();
+adInfo.put("tag_key", "value");
+ConvivaAdAnalytics.setAdInfo (Map<String, Object> contentInfo);`
+```
+	
 
 ### Pre-Defined Tags
 
