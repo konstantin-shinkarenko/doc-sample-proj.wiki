@@ -2,11 +2,11 @@ Metadata is a very powerful way to enrich your analytics. It's applicable for ei
 Provide metadata to analyse your data under different dimensions, e.g content, audience, device, workflow, player, versioning and so on. 
 
 Conviva categorizes metadata tags into three buckets:
-* Pre-defined: common, Conviva-defined tags that shall be reported as part of contentInfo for video and ad content.
-* Device metadata. May or may not be auto-detected by Conviva. For Android, Conviva auto-detects device metadata.  
-* Custom Tags: tags that allows to extend metadata by your specific tags for either video or ad content, per business requirement. 
+* **Pre-defined**: common, Conviva-defined tags that shall be reported as part of contentInfo for video and ad content.
+* **Device metadata**. May or may not be auto-detected by Conviva. For Android, Conviva auto-detects device metadata.  
+* **Custom Tags**: tags that allows to extend metadata by your specific tags for either video or ad content, per business requirement. 
 
-Report metadata. 
+## Pre-defined and Custom metadata API syntax 
 To set pre-defined or custom tags for video content, use the method: 
 ```
 Map<String,Object> contentInfo = new HashMap< >();
@@ -21,21 +21,22 @@ adInfo.put("tag_key", "value");
 ConvivaAdAnalytics.setAdInfo (Map<String, Object> contentInfo);`
 ```
 	
-
 ### Pre-Defined Tags
 
 All the mandatory tags are defined below along with their explanations. A code sample is shown after the table.
 
-|Description|Key|Type|Required|Notes|
+|Key|Type|Required|Description|
 |-----------|---|----|--------|-----|
-|Stream URL|STREAM_URL|string|Y|The URL from which the video is initially loaded.|
-|Asset Name|ASSET_NAME|string|Y|Unique name for each stream/video asset. Values are your choice, but a human-readable text prefixed with the unique video ID works best in most Conviva SDK's.<br/>This provides for clarity in reports and makes most popular content easily identifiable.Pattern: [videoID] Video Title<br/>The following are typical patterns for VOD (movies and episodic content) and Live streams:<br/>```Movie Pattern: [{contentId}] {Movie Title}```<br/>```Sample Value: [12345] The ABC Movie```<br/>```Episode Pattern: [{contentId}] {Show Title} - S:{Season Number}:E{Episode Number} - {Episode Title}```<br/>```Sample Value: [67890] The XYZ Show - S3:E1 - The Pilot Episode```<br/>```Live Stream Pattern: [{channelNumber}] {Chanel Name}```<br/>```Sample Value: [10] PQRS Bay Area```|
-|Stream Type|IS_LIVE|string|Y|Denotes whether the content is video on-demand or a live stream. Affects the computation and availability of the Conviva metrics.<br/><br/>```{Enum – ConvivaSdkConstants.StreamType.UNKNOWN/LIVE/VOD}```|
-|Player Name|PLAYER_NAME|string|Y|A string value used to distinguish individual apps, players, locations, platforms, and/or deployments. Simple values that are unique across all of your integrated platforms work best here. Do not include the build or version number in this property. The intention is to have a higher-level value to easily configure a filter to isolate the metrics of this Player|
-|Viewer ID|VIEWER_ID|string|Y for Viewers Module.|A unique identifier to distinguish individual viewers or devices through Conviva's Viewers Module (purchase required). The identifier may be a user's unique username, an email address, a unique device identifier, or a generated GUID.|
-|Default Resource|DEFAULT_RESOURCE|string|N|Default video server resource to report for the content. Use when the video server resource cannot be directly inferred from streamUrl.<br/>Examples: EDGECONVIVA SDKT-1, AKAMAI-FREE, LEVEL3-PREMIUM...|
-|Duration|DURATION|integer|N|Duration of the video content, in seconds.|
-|Encoded Frame Rate|ENCODED_FRAMERATE|integer|N|Encoded frame rate of the video in frames per second.|
+|**STREAM_URL**
+<br>
+_**required**_|string|Y|The URL from which the video is initially loaded.|
+|**ASSET_NAME**|string|Y|Unique name for each stream/video asset. Values are your choice, but a human-readable text prefixed with the unique video ID works best in most Conviva SDK's.<br/>This provides for clarity in reports and makes most popular content easily identifiable.Pattern: [videoID] Video Title<br/>The following are typical patterns for VOD (movies and episodic content) and Live streams:<br/>```Movie Pattern: [{contentId}] {Movie Title}```<br/>```Sample Value: [12345] The ABC Movie```<br/>```Episode Pattern: [{contentId}] {Show Title} - S:{Season Number}:E{Episode Number} - {Episode Title}```<br/>```Sample Value: [67890] The XYZ Show - S3:E1 - The Pilot Episode```<br/>```Live Stream Pattern: [{channelNumber}] {Chanel Name}```<br/>```Sample Value: [10] PQRS Bay Area```|
+|**IS_LIVE**|string|Y|Denotes whether the content is video on-demand or a live stream. Affects the computation and availability of the Conviva metrics.<br/><br/>```{Enum – ConvivaSdkConstants.StreamType.UNKNOWN/LIVE/VOD}```|
+|PLAYER_NAME|string|Y|A string value used to distinguish individual apps, players, locations, platforms, and/or deployments. Simple values that are unique across all of your integrated platforms work best here. Do not include the build or version number in this property. The intention is to have a higher-level value to easily configure a filter to isolate the metrics of this Player|
+|VIEWER_ID|string|Y for Viewers Module.|A unique identifier to distinguish individual viewers or devices through Conviva's Viewers Module (purchase required). The identifier may be a user's unique username, an email address, a unique device identifier, or a generated GUID.|
+|DEFAULT_RESOURCE|string|N|Default video server resource to report for the content. Use when the video server resource cannot be directly inferred from streamUrl.<br/>Examples: EDGECONVIVA SDKT-1, AKAMAI-FREE, LEVEL3-PREMIUM...|
+|DURATION|integer|N|Duration of the video content, in seconds.|
+|ENCODED_FRAMERATE|integer|N|Encoded frame rate of the video in frames per second.|
 
 Conviva defines few recommended metadata, refer to the ConvivaSdkConstants class for more content metadata parameters.
 
