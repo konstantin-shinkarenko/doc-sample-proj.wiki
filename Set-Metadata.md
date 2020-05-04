@@ -31,6 +31,7 @@ Map<String, Object> contentInfo = new HashMap<String, Object>();
 contentInfo.put(ConvivaSdkConstants.ASSET_NAME, "[channel_id] Live Channel Name");
 ... // set the values for the other keys as appropriate 
 videoAnalytics.setContentInfo(contentInfo);
+```
 
 |Key|Type|Description|
 |---|----|-----|
