@@ -9,4 +9,4 @@ If you're using ExoPlayer, you will need to install the ExoPlayer module:
 ```
 implementation 'com.conviva.sdk:conviva-exoplayer-sdk:4.0+'
 ```
-[NEXT STEP](https://github.com/konstantin-shinkarenko/doc-sample-proj/wiki/Init)
+[NEXT STEP](https://github.com/konstantin-shinkarenko/doc-sample-proj/wiki/Init-and-key-steps)
