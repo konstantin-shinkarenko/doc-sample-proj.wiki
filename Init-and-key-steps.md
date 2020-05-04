@@ -14,8 +14,8 @@ implementation 'com.conviva.sdk:conviva-exoplayer-sdk:4.0+'
 ### 2. Init ConvivaAnalytics
 Init the SDK by initialising ConvivaAnalytics object: 
 ```
-init(Context appContext, String customerKey); // Production settings
-public static void init(Context appContext, String customerKey, Map<string, object> settings); // use settings for Debug release
+init(Context appContext, String customerKey); // init for Production
+init(Context appContext, String customerKey, Map<string, object> settings); // use 'settings' for Debug release
 ```
 * **_appContext_**: Android application context
 * **_customerKey_**: String to identify specific customer account. Different keys shall be used for development / debug versus production environment. Find your keys on the [account info](https://pulse.conviva.com/account_info) page in Pulse
@@ -24,12 +24,8 @@ public static void init(Context appContext, String customerKey, Map<string, obje
 ```ConvivaSdkConstants.GATEWAY_URL // Touchstone URL```
 ```ConvivaSdkConstants.LOG_LEVEL // Enables debug-level log verbosity```
 
-|Parameter|Description|
-|---------|-----------|
-|Context |Android application context|
-|CustomerKey|String to identify specific customer account. Different keys shall be used for development / debug versus production environment. Find your keys on the [account info](https://pulse.conviva.com/account_info) page in Pulse|
-|Settings|Map of Conviva settings. The allowed settings are:<br/><br/>		```ConvivaSdkConstants.GATEWAY_URL (Touchstone URL)```<br/>		```ConvivaSdkConstants.LOG_LEVEL. This enables debug logs.```<br/><br/>The 'settings' object shall not be passed / set to null in production.|
-
+Sample code illustrating initialisation with / without debug: 
+```
 	if(BuildConfig.DEBUG){
 	   Map<String, Object&t; settings = new HashMap<String, Object>();
 	   String gatewayUrl = "<https://TEST_CUSTOMER_KEY.testonly.conviva.com";
@@ -41,7 +37,7 @@ public static void init(Context appContext, String customerKey, Map<string, obje
 	       //production release
    	       ConvivaAnalytics.init (getApplicationContext(), PRODUCTION_CUSTOMER_KEY);
 	}
-
+```
 ☞ IMPORTANT: Please remove the Touchstone gatewayUrl and LogLevel settings for your production release.
 NO need to explicitly set gatewayUrl for production: the Conviva SDK has the right default value. 
 
