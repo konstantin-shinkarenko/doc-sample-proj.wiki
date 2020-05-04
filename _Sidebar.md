@@ -2,7 +2,7 @@
   * [Init and key steps](https://github.com/konstantin-shinkarenko/doc-sample-proj/wiki/Init-and-key-steps)
   * [Set Metadata](https://github.com/konstantin-shinkarenko/doc-sample-proj/wiki/Set-Metadata)
   * [Integrating players](https://github.com/konstantin-shinkarenko/doc-sample-proj/wiki/Integrate-players)
-    * [Exo Player](https://github.com/konstantin-shinkarenko/doc-sample-proj/wiki/Player:-HTML5-Desktop-Player)
+    * [Exo Player](https://github.com/konstantin-shinkarenko/doc-sample-proj/wiki/Player:-ExoPlayer)
     * [Custom player](https://github.com/konstantin-shinkarenko/doc-sample-proj/wiki/Player:-custom-player)
     * [NexStreaming (etc)](https://github.com/konstantin-shinkarenko/doc-sample-proj/wiki/Player:-NexStreaming)
   * [Handling Ads - WIP](https://github.com/konstantin-shinkarenko/doc-sample-proj/wiki/Handling-Ads)
