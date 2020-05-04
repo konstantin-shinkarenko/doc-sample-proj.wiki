@@ -23,11 +23,11 @@ Example usage:
 
 |Key|Description|
 |--------------------|-----------|
-|PLAYER_STATE|_Requires: enum._ All player state changes such as Playing, Buffering etc. should be reported to CONVIVA SDK.|
+|PLAYER_STATE|_Requires: enum ConvivaSdkConstants.PlayerState._ All player state changes such as Playing, Buffering etc. should be reported to CONVIVA SDK.|
 |BITRATE|_Requires: int (kbps)._ Report new bitrate value on change event (video + audio, or video only if audio isn't available)|
-|SEEK_START|Start of seeking or scrubbing by user|
-|SEEK_END|End of seeking or scrubbing by user|
-|PLAY_HEAD_TIME|_Requires: long (seconds)._ Current playback position.|
-|BUFFER_LENGTH|Report current Buffer length of the player.|
+|SEEK_START|_Optional: int (units - ??)_ . Start of seeking or scrubbing by user. If seek position is known, report as the method argument.|
+|SEEK_END|_Requires: none_. End of seeking or scrubbing by user|
+|PLAY_HEAD_TIME|_Requires: long (seconds or ms - ??)._ Current playback position.|
+|BUFFER_LENGTH|_Requires: long (seconds or ms - ??)._ Report current Buffer length of the player.|
 |RENDERED_FRAMERATE|Rendered framerate in fps.|
-|CDN IP|CDN IP address in string format.<br/>☞ NOTE: The Conviva ExoPlayer module can also auto collect the CDN IP. Please contact Conviva Support to enable auto collection.|
+|CDN IP|_Requires: string._ CDN IP address in string format.<br/>☞ NOTE: The Conviva ExoPlayer module can also auto collect the CDN IP. Please contact Conviva Support to enable auto collection.|
