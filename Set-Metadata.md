@@ -57,11 +57,10 @@ Set custom tags in a similar way for either video or ad content, by using approp
 ```
 Map<String, Object> contentInfo = new HashMap<String, Object>();
 contentInfo.put("key", "value");
-
 videoAnalytics.setContentInfo(contentInfo);
 
 Map<String, Object> adInfo = new HashMap<String, Object>();
 adInfo.put("key", "value");
-
 adAnalytics.setAdInfo(adInfo);
 ```
+[NEXT STEP](https://github.com/konstantin-shinkarenko/doc-sample-proj/wiki/Integrate-players)
