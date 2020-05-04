@@ -18,11 +18,12 @@ init(Context appContext, String customerKey); // init for Production
 init(Context appContext, String customerKey, Map<string, object> settings); // use 'settings' for Debug release
 ```
 
-* `**_appContext_**:` Android application context
-* **_customerKey_**: String to identify specific customer account. Different keys shall be used for development / debug versus production environment. Find your keys on the [account info](https://pulse.conviva.com/account_info) page in Pulse
-* **_settings_**: Map of Conviva settings to enable debug. Shall not be set / set to null in production. The allowed settings are:		
+* `appContext_` Android application context
+* `customerKey`: String to identify specific customer account. Different keys shall be used for development / debug versus production environment. Find your keys on the [account info](https://pulse.conviva.com/account_info) page in Pulse
+* `settings`: Map of Conviva settings to enable debug. Shall not be set in production. 
+The allowed settings are:		
 ```ConvivaSdkConstants.GATEWAY_URL // Touchstone URL```
-```ConvivaSdkConstants.LOG_LEVEL // Enables debug-level log verbosity```
+```ConvivaSdkConstants.LOG_LEVEL // set to ConvivaSdkConstants.LogLevel.DEBUG for debug-level log verbosity```
 
 Sample code illustrating initialisation with / without debug: 
 ```
