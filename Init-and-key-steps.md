@@ -50,7 +50,7 @@ However, if you are implementing Conviva on a Set Top Box or other custom Androi
 ConvivaVideoAnalytics videoAnalytics = ConvivaAnalytics.buildVideoAnalytics(getApplicationContext());
 ```
 ### 5. Init adAnalytics
-Required only if video application supports Ad functionality (either server-side or client-side). 
+Required only if video application supports Ads (either server-side or client-side). 
 ```
 // adAnalytics would be used throughout the integration.
 ConvivaAdAnalytics convivaAdAnalytics = ConvivaAnalytics.buildAdAnalytics(getApplicationContext(), videoAnalytics);
