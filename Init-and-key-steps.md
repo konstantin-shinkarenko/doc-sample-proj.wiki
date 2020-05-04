@@ -14,8 +14,7 @@ implementation 'com.conviva.sdk:conviva-exoplayer-sdk:4.0+'
 ### 2. Init ConvivaAnalytics
 Init the SDK by initialising ConvivaAnalytics object: 
 ```
-ConvivaAnalytics.init(Context appContext, String customerKey); // init for Production
-ConvivaAnalytics.init(Context appContext, String customerKey, Map<string, object> settings); // use 'settings' for Debug release
+ConvivaAnalytics.init(Context appContext, String customerKey, Map<string, object> settings); 
 ```
 * `appContext`: Android application context;
 * `customerKey`: String to identify specific customer account. Different keys shall be used for development / debug versus production environment. Find your keys on the [account info](https://pulse.conviva.com/account_info) page in Pulse;
