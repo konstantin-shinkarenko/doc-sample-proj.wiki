@@ -11,13 +11,17 @@ If using ExoPlayer, add ExoPlayer module SDK:
 implementation 'com.conviva.sdk:conviva-exoplayer-sdk:4.0+'
 ```
 
-### 2. Init Convivaanalytics
+### 2. Init ConvivaAnalytics
 Init the SDK by initialising ConvivaAnalytics object: 
 ```
-init(Context applicationContext, String customerKey); // Production settings
-public static void init(Context context, String customerKey, Map<string, object> settings); // use settings for Debug release
+init(Context appContext, String customerKey); // Production settings
+public static void init(Context appContext, String customerKey, Map<string, object> settings); // use settings for Debug release
 ```
+* appContext: Android application context
+* customerKey: String to identify specific customer account. Different keys shall be used for development / debug versus production environment. Find your keys on the [account info](https://pulse.conviva.com/account_info) page in Pulse
+* settings: Map of Conviva settings. The allowed settings are:<br/><br/>		
 
+```ConvivaSdkConstants.GATEWAY_URL (Touchstone URL)```<br/>		```ConvivaSdkConstants.LOG_LEVEL. This enables debug logs.```<br/><br/>The 'settings' object shall not be passed / set to null in production.
 To enable debug mode, pass the 'settings' object as 3rd argument: 
 `public static void init(Context appContext, String customerKey, Map<string, object> settings);`
 |Parameter|Description|
