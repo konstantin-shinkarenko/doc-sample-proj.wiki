@@ -26,7 +26,7 @@ ConvivaAdAnalytics.setAdInfo (Map<String, Object> contentInfo);`
 All the mandatory tags are defined below along with their explanations. A code sample is shown after the table.
 
 |Key|Type|Required|Description|
-|-----------|---|----|--------|-----|
+|---|----|--------|-----|
 |**STREAM_URL**
 <br>
 _**required**_|string|Y|The URL from which the video is initially loaded.|
