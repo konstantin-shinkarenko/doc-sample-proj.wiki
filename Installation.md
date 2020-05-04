@@ -1,1 +1,11 @@
-To install Conviva library, use NPM or download from [this link](https://github.com/conviva-js-sdk-download)
+NOTE: Add jcenter() repository in your root file to automatically install via Gradle. Add Conviva core SDK as shown below.
+
+The ultimate part of the SDK: 
+```
+implementation 'com.conviva.sdk:conviva--sdk:4.0+'
+```
+
+If you're using ExoPlayer, you will need to install the ExoPlayer module: 
+```
+implementation 'com.conviva.sdk:conviva-exoplayer-sdk:4.0+'
+```
