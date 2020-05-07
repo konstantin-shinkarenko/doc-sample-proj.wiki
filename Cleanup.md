@@ -1,6 +1,11 @@
-When the video playback ends; we recommend that the application cleans up VideoAnalytics and cleans up SDK while gracefully exiting from the application respectively. You can add cleanup hooks at appropriate places.
+When the video playback ends, do the call: 
+`videoAnalytics.reportPlaybackEnded();`
 
-Use release(); to reset the VideoAnalytics and SDK.
+For Ad content, do
+`adAnalytics.adEnded()`
+
+On application exit, or when corresponding object responsible for Conviva reporting is destroyed, we recommend that the application releases the objects:
+
 ```
 videoAnalytics.release();
 adAnalytics.release(); // if initialized
